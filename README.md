@@ -1,4 +1,4 @@
-<h1>Oi meu nome é Kennedy Kauan</h1> 
+<h1>Oi meu nome é Kennedy K</h1> 
 <p>Sou Dev focado no backend. Eu gosto de estudar inteligência artificial, banco de dados e automatizar coisas utilizando python.</p>
 
 <div style="display: inline_block"><br>

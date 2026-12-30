@@ -1,5 +1,5 @@
 <h1>Oi meu nome é Kennedy K</h1> 
-<p>Sou Estudante de Eng. de Software focado no backend. Eu gosto de estudar tópicos relacionados à inteligência artificial, banco de dados e automatizar coisas.</p>
+<p>Sou Estudante de Eng. de Software Focado no Backend. Eu Gosto de Estudar Tópicos Relacionados à Inteligência Artificial, Automatizar Coisas e InfoSec.</p>
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Kennedy-Python" height="30" width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg">
